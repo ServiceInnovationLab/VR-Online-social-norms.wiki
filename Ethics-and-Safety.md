@@ -4,6 +4,6 @@ These are linked below for reference only:
 
 [Information and Consent form](https://github.com/ServiceInnovationLab/VR-Empathy/wiki/Files/Information%20and%20Consent%20Form%20-%20VR%20Digital%20Social%20Norms.pdf)
 
-[Ethics Planning Template.pdf](https://github.com/ServiceInnovationLab/VR-Empathy/wiki/Files/Ethics_Planning_Template.pdf)
+[Ethics Planning Template](https://github.com/ServiceInnovationLab/VR-Empathy/wiki/Files/Ethics_Planning_Template.pdf)
 
-[Team Safety Plan Template.pdf](https://github.com/ServiceInnovationLab/VR-Empathy/wiki/Files/Team_Safety_Plan_Template.pdf)
+[Team Safety Plan Template](https://github.com/ServiceInnovationLab/VR-Empathy/wiki/Files/Team_Safety_Plan_Template.pdf)
