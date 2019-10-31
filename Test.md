@@ -1,2 +1,2 @@
 ![](Files/Information and Consent Form - VR Digital Social Norms.pdf)
-[Modifying with JSON format for runtime use](https://github.com/ServiceInnovationLab/VR-Empathy/wiki/Files/Information and Consent Form - VR Digital Social Norms.pdf)
+[Modifying with JSON format for runtime use](https://github.com/ServiceInnovationLab/VR-Empathy/wiki/Files/Information%20and%20Consent%20Form%20-%20VR%20Digital%20Social%20Norms.pdf)
