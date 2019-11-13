@@ -6,7 +6,7 @@ It has only been tested on Windows.
 
 - Unity editor (This project was made with Unity 2019.1.2)
 - Steam and SteamVR  (if using the HTC Vive VR Headset)
-- A Git client with Large File Storage (LFS) support.
+- A Git client with Large File Storage (LFS) support.  For example, [Github Desktop](https://desktop.github.com/) (more user friendly) or [normal Git](https://git-scm.com/downloads)
 
 ## Cloning the repository
 
