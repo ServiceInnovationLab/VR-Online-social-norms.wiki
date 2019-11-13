@@ -41,6 +41,6 @@ The messages are sent in the order that they are listed in, except for the pile 
 
 ## Modifying
 
-[Modifying with Excel](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/2a.-Modifying-the-Experience-Scenario-(Excel))
+[Modifying with Excel](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Modifying-the-Experience-Scenario-(Excel))
 
-[Modifying with Unity](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/2b.-Modifying-the-Experience-Scenario-(Unity))
+[Modifying with Unity](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Modifying-the-Experience-Scenario-(Unity))
