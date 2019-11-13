@@ -2,6 +2,11 @@
 
 [2. Modifying the Experience Scenario](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Modifying-the-Experience-Scenario)
 
+
+[2.a Modifying with Excel](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Modifying-the-Experience-Scenario-(Excel))
+
+[2.b Modifying with Unity](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Modifying-the-Experience-Scenario-(Unity))
+
 [3. Ethics and Safety](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Ethics-and-Safety)
 
 [4. Localisation](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Localisation)
