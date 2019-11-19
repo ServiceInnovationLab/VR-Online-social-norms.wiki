@@ -16,3 +16,5 @@
 [4. Localisation](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Localisation)
 
 [5. Scripts Overview](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Scripts-Overview)
+
+[6. Multiple people in a space (Multiplayer)](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Multiple-people-in-the-space)
