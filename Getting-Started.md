@@ -1,5 +1,3 @@
-# Getting Started
-
 - [1. Setting Up and Building](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Setting-up-and-building)
 - [2. Modifying the Experience Scenario](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Modifying-the-Experience-Scenario)
 - [3. Ethics and Safety](https://github.com/ServiceInnovationLab/VR-Digital-social-norms/wiki/Ethics-and-Safety)
