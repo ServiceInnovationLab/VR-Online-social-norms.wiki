@@ -1,6 +1,8 @@
 Our Virtual Reality tool explores the topic of current digital social norms using online hate speech as a focus.
 
-[![View overview video](http://img.youtube.com/vi/pUIPbUMwqHg/0.jpg)](http://www.youtube.com/watch?v=pUIPbUMwqHg "Overview video")
+
+
+[![View overview video](images/video.png)](http://www.youtube.com/watch?v=pUIPbUMwqHg "Overview video")
 
 We wanted to understand how technology (in this case, VR) might be used to explore factors that drive disruptive digital behaviours, the social impacts of these behaviours, and how to ensure safe environments so that all New Zealanders are able to participate in, contribute to and benefit from the digital world.
 
