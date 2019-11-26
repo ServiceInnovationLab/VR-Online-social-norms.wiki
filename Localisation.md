@@ -126,3 +126,19 @@ This table describes where each of the translations get used:
 | FollowingAndFollowers| Text for showing the number of followers and people the sender is following. `{FollowingCount}` is a placeholder for the number of people the sender  following. `{FollowersCount}` is a placeholder for the number of people following the sender|
 | JoinedDate| The joined date for the sender on twitter|
 | EditProfile| The text of the edit profile button on the sender's twitter|
+
+## Localising more fields
+
+We are using the [Lean Localisation](http://carloswilkes.com/Documentation/LeanLocalization) for localisation.
+
+If you add more fields that you want to be localisable, then all you need to do is:
+
+Unity **Text** components: Add a Lean Localized Text script. Set the Translation Name (a new identifier) and Fallback Text.
+Also add in a Lean Localized Text Font script with Translation Name being `NormalFont`.
+
+![Unity View of setup](images/Localisation/text_localisation.png)
+
+**Text Mesh Pro** components: Add a Lean Localized Text Mesh Pro UGUI script. Set the Translation Name (a new identifier) and Fallback Text.
+Also add in a Lean Localized Text Mesh Pro UGUI Font script with Translation Name being one of: `MediumSdfFont`, `NormalSdfFont` or `LightSdfFont`.
+
+![Unity View of setup](images/Localisation/textmeshpro_localisation.png)
