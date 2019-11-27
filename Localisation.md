@@ -136,9 +136,9 @@ If you add more fields that you want to be localisable, then all you need to do 
 Unity **Text** components: Add a Lean Localized Text script. Set the Translation Name (a new identifier) and Fallback Text.
 Also add in a Lean Localized Text Font script with Translation Name being `NormalFont`.
 
-![Unity View of setup](images/Localisation/text_localisation.png)
+![Unity View of setup](images/localisation/text_localisation.png)
 
 **Text Mesh Pro** components: Add a Lean Localized Text Mesh Pro UGUI script. Set the Translation Name (a new identifier) and Fallback Text.
 Also add in a Lean Localized Text Mesh Pro UGUI Font script with Translation Name being one of: `MediumSdfFont`, `NormalSdfFont` or `LightSdfFont`.
 
-![Unity View of setup](images/Localisation/textmeshpro_localisation.png)
+![Unity View of setup](images/localisation/textmeshpro_localisation.png)
