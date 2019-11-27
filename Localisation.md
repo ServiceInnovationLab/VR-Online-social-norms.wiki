@@ -144,3 +144,4 @@ Also add in a Lean Localized Text Mesh Pro UGUI Font script with Translation Nam
 ![Unity View of setup](images/localisation/textmeshpro_localisation.png)
 
 You can then use the Translation Name in the localisation files, adding a new line in for it.
+The Fallback Text is used if the loaded localisation file does not contain the new Translation Name.
