@@ -142,3 +142,5 @@ Also add in a Lean Localized Text Font script with Translation Name being `Norma
 Also add in a Lean Localized Text Mesh Pro UGUI Font script with Translation Name being one of: `MediumSdfFont`, `NormalSdfFont` or `LightSdfFont`.
 
 ![Unity View of setup](images/localisation/textmeshpro_localisation.png)
+
+You can then use the Translation Name in the localisation files, adding a new line in for it.
