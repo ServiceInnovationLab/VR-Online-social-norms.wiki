@@ -129,7 +129,7 @@ This table describes where each of the translations get used:
 
 ## Localising more fields
 
-We are using the [Lean Localisation](http://carloswilkes.com/Documentation/LeanLocalization) for localisation.
+We are using the [Lean Localisation](http://carloswilkes.com/Documentation/LeanLocalization) package for localisation.
 
 If you add more fields that you want to be localisable, then all you need to do is:
 
