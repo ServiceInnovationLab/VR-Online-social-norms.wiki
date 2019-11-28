@@ -12,7 +12,7 @@ Load the `NZ Nature Scene_Multiplayer` scene in Unity. Choose one computer and c
 
 ![Host button](images/multiplayer/host.png)
 
-Run the Command Prompt and run the `ipconfig` command to get the IPv4 address which is likely in the form of `192.168.x.x`.
+Run the Command Prompt and run the `ipconfig` command to get the IPv4 address which is likely in the form of `192.168.x.x` (as this will be the local address).
 
 Load the same scene on the second computer. Enter in the IP address instead of the `localhost` and click `LAN Connect`:
 
